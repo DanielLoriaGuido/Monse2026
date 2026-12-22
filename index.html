@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>A Little Birthday Surprise</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Figtree:wght@400;700&display=swap" />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <script src="js/main.js" defer></script>
+    <script src="js/navigation.js" defer></script>
+    <script src="js/music-player.js" defer></script>
+    <script src="js/presents.js" defer></script>
+  </head>
+
+  <body>
+    <main class="welcome-screen">
+      <div class="welcome-content">
+        <p class="eyebrow">A special day for someone special</p>
+
+        <h1>Happy Birthday!</h1>
+
+        <p class="welcome-message">
+          I have prepared a little surprise...
+        </p>
+
+        <button
+          class="cake-button"
+          id="cake-button"
+          type="button"
+          aria-label="Click the birthday cake to reveal your surprise"
+        >
+          <span class="cake-illustration" aria-hidden="true">
+            <span class="cake-plate"></span>
+
+            <span class="cake-layer cake-bottom">
+              <span class="cake-frosting"></span>
+            </span>
+
+            <span class="cake-layer cake-middle">
+              <span class="cake-frosting"></span>
+            </span>
+
+            <span class="cake-layer cake-top">
+              <span class="cake-frosting"></span>
+            </span>
+
+            <span class="cake-candles">
+              <span class="candle">
+                <span class="candle-flame"></span>
+              </span>
+              <span class="candle">
+                <span class="candle-flame"></span>
+              </span>
+              <span class="candle">
+                <span class="candle-flame"></span>
+              </span>
+            </span>
+          </span>
+        </button>
+
+        <p class="instruction">
+          Click the cake to see your surprise!
+        </p>
+
+        <div
+          class="surprise-message"
+          id="surprise-message"
+          aria-live="polite"
+          hidden
+        >
+          <h2>A little surprise for you!</h2>
+
+          <p>
+            I hope your day is filled with happiness,
+            beautiful moments, and everything you love 🖤.
+          </p>
+        </div>
+      </div>
+
+      <section class="main-menu" id="main-menu" hidden>
+        <p class="eyebrow">Your birthday journey</p>
+
+        <h2 class="menu-heading">Choose your surprise</h2>
+
+        <p class="menu-description">
+          There are a few little things waiting for you.
+        </p>
+
+        <div class="menu-options">
+          <button
+            class="menu-card letter-card"
+            data-section="letter"
+            type="button"
+          >
+            <span class="menu-icon" aria-hidden="true">✉</span>
+            <span class="menu-card-title">Letter</span>
+            <span class="menu-card-description">
+              A little message for you
+            </span>
+          </button>
+
+          <button
+            class="menu-card music-card"
+            data-section="music"
+            type="button"
+          >
+            <span class="menu-icon" aria-hidden="true">♫</span>
+            <span class="menu-card-title">Music</span>
+            <span class="menu-card-description">
+              Songs picked for you
+            </span>
+          </button>
+
+          <button
+            class="menu-card presents-card"
+            data-section="presents"
+            type="button"
+          >
+            <span class="menu-icon" aria-hidden="true">✧</span>
+            <span class="menu-card-title">Presents</span>
+            <span class="menu-card-description">
+              A few unexpected surprises
+            </span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Letter section -->
+      <section
+        class="content-section letter-experience"
+        id="letter-section"
+        hidden
+      >
+        <p class="eyebrow">A little something for you</p>
+
+        <h2>A Letter for You</h2>
+
+        <p class="letter-instruction" id="letter-instruction">
+          There's a little message waiting inside.
+          Click the envelope to open it.
+        </p>
+
+        <!-- Envelope -->
+        <button
+          class="envelope-button"
+          id="envelope-button"
+          type="button"
+          aria-label="Open your birthday letter"
+        >
+          <span class="envelope">
+            <span class="envelope-back"></span>
+            <span class="envelope-letter"></span>
+            <span class="envelope-front"></span>
+            <span class="envelope-flap"></span>
+            <span class="envelope-seal">♥</span>
+          </span>
+        </button>
+
+        <!-- letter -->
+        <article class="birthday-letter" id="birthday-letter" hidden>
+          <div class="letter-paper">
+            <p class="letter-date">December 13, 2026</p>
+
+            <h3>🎉 Happy Birthday!</h3>
+
+            <p>
+              Today is a special day, and I wanted to create something
+              a little different to celebrate you. ✨
+            </p>
+
+            <p>
+              Today starts a new day in your life, a new chapter, a new era of happiness, beautiful experiences, new opportunities, and many reasons to laugh and smile.
+            </p>
+
+            <p>
+              I hope you have a nice day, that you really enjoy your birthday, and that you have many, many more.
+              I hope all your wishes come true, and that God blesses you, my dear, with happiness, love, peace, luck, and faith.
+            </p>
+
+            <p>
+              I'm sorry for not telling you this enough, but you're an amazing person. ✨
+              <br>You're smart and curious, always knowing things about different topics, and when you get hooked, you become an expert on any matter.
+              <br>You're independent, you know how to do everything, and when you don't know, you look for a way to do it.
+              <br>You're strong; I know you've been through many situations and have always been able to get through them and become stronger than before.
+              <br>You're kind and empathetic, even when you try to pretend you don't care for people.
+              <br>You're gorgeous—no one can compete with those eyes, those lips, or even your small and cute nose.
+              <br>Thank you for being the wonderful person you are.
+            </p>
+
+            <p class="letter-signature">
+              <br>
+              Daniel 
+            </p>
+          </div>
+        </article>
+
+        <button class="home-button" type="button">
+          Back to Home
+        </button>
+      </section>
+
+      <!-- Music section -->
+      <section class="music-section" id="music-section" hidden>
+        <div class="music-header">
+          <p class="eyebrow">A collection of songs</p>
+          <h2>A Little Music 🎶</h2>
+          <p>Some songs I wanted to share with you.</p>
+        </div>
+
+        <!-- Music player -->
+        <div class="music-player">
+          <!-- YouTube video player -->
+          <div class="youtube-player-container">
+            <div id="youtube-player"></div>
+          </div>
+
+          <div class="now-playing">
+            <div>
+              <h3 id="track-title">Song Title</h3>
+              <p id="track-artist">Artist Name</p>
+            </div>
+            <button id="like-button" class="icon" type="button" aria-label="Like song" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 21C5 16 2 12.500 2 8.500a5 5 0 0 1 10-2 5 5 0 0 1 10 2c0 4-3 7.500-10 12.500z" />
+              </svg>
+            </button>
+          </div>
+          <input type="range" id="progress-bar" min="0" max="100" value="0" step="0.1" aria-label="Track progress" />
+          <div class="time-information">
+            <span id="current-time">0:00</span>
+            <span id="duration">0:00</span>
+          </div>
+          <div class="player-controls">
+            <button id="shuffle-button" class="icon line" type="button" aria-label="Shuffle" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 7h3c5 0 7 10 12 10h3M3 17h3c5 0 7-10 12-10h3M18 4l3 3-3 3M18 14l3 3-3 3" />
+              </svg>
+            </button>
+            <button id="previous-button" class="icon" type="button" aria-label="Previous song">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 4h3v7l11-7v16L8 13v7H5z" />
+              </svg>
+            </button>
+            <button id="play-button" class="play-button" type="button" aria-label="Play music">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path class="i-play" d="M8 5l12 7-12 7z" />
+                <path class="i-pause" d="M7 5h3v14H7zM14 5h3v14h-3z" />
+              </svg>
+            </button>
+            <button id="next-button" class="icon" type="button" aria-label="Next song">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19 4h-3v7L5 4v16l11-7v7h3z" />
+              </svg>
+            </button>
+            <button id="repeat-button" class="icon line on" type="button" aria-label="Repeat playlist" aria-pressed="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 12V9a3 3 0 0 1 3-3h13M17 3l3 3-3 3M20 12v3a3 3 0 0 1-3 3H4M7 15l-3 3 3 3" />
+              </svg>
+            </button>
+          </div>
+          <div class="player-footer">
+            <button id="lyrics-toggle-button" class="icon line" type="button" aria-label="Show lyrics" aria-expanded="false" aria-controls="lyrics-panel">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 5h16M4 10h16M4 15h10M4 20h7" />
+              </svg>
+            </button>
+            <button id="queue-button" class="icon line on" type="button" aria-label="Show playlist" aria-pressed="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 6h12M3 12h18M3 18h18M3 3l4 3-4 3z" />
+              </svg>
+            </button>
+          </div>
+          <p id="player-status" class="player-status" aria-live="polite"></p>
+        </div>
+        <div class="lyrics-container">
+          <div class="lyrics-panel" id="lyrics-panel" hidden>
+            <h3>Lyrics</h3>
+            <p class="lyrics-content" id="lyrics-content"></p>
+          </div>
+        </div>
+        
+        <!-- Playlist -->
+        <div class="playlist-container">
+          <h3>Your Playlist</h3>
+
+          <div class="playlist" id="playlist">
+            <!-- JavaScript will generate the playlist here -->
+          </div>
+        </div>
+
+        <!-- Return home -->
+        <button class="home-button" type="button">
+          Back to Home
+        </button>
+      </section>
+
+      <!-- Presents section -->
+      <section
+        class="content-section presents-section"
+        id="presents-section"
+        hidden
+      >
+        <div class="presents-header">
+          <p class="eyebrow">Something special for you</p>
+          <h2>Little Surprises</h2>
+          <p>Every little surprise comes with a special message.</p>
+        </div>
+
+        <!-- Random surprise display -->
+        <div class="surprise-container" id="surprise-container">
+          <div
+            class="surprise-illustration"
+            id="surprise-illustration"
+          >
+            <canvas id="surprise-canvas" width="640" height="640" role="img" aria-label="Animated surprise"></canvas>
+          </div>
+
+          <h3 id="surprise-title">A Little Surprise</h3>
+
+          <p id="surprise-description">
+            Something special is waiting for you.
+          </p>
+
+          <button
+            class="surprise-button"
+            id="surprise-button"
+            type="button"
+          >
+            Reveal My Surprise
+          </button>
+        </div>
+
+        <button class="home-button" type="button">
+          Back to Home
+        </button>
+      </section>
+    </main>
+  </body>
+</html>
